@@ -25,8 +25,7 @@ class ToyDatasetGenerator(BaseModel):
     def generate(data_size: int):
         predictors = torch.randn(
             [data_size, 2],
-            requires_grad=True
-        )  # if datasize is not pair, there's a dimension mismatch
+        )  # if datasize isn't odd , there's a dimension mismatch
         logger.info(f"Criterion mean is : {torch.mean(predictors)}")
         linear_transformation=nn.Linear(in_features=2,out_features=1)
         target = linear_transformation(predictors)
