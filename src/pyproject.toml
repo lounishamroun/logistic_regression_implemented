@@ -1,0 +1,19 @@
+[project]
+name = "logistic-regression-implemented"
+version = "0.1.0"
+description = "This project implements logistic regression from scratch to better understand the underlying mathematical and statistical principles behind classification. Alongside the custom implementation, experiments with well-known libraries."
+authors = [
+    {name = "Lounis",email = "lounis.hamroun@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11.9,<3.14"
+dependencies = [
+    "logfire (>=4.7.0,<5.0.0)",
+    "pydantic (>=2.11.9,<3.0.0)",
+    "black (>=25.1.0,<26.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
