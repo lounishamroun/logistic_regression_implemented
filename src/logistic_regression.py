@@ -22,22 +22,22 @@ class ToyDatasetGenerator(BaseModel):
         super().__init__()
         self.data_size: conint(multiple_of=2)
 
+    @staticmethod 
     def generate(data_size: int):
         predictors = torch.randn(
             [data_size, 2],
+            dtype=torch.float32
         )  # if datasize isn't odd , there's a dimension mismatch
         logger.info(f"Criterion mean is : {torch.mean(predictors)}")
         linear_transformation=nn.Linear(in_features=2,out_features=1)
         target = linear_transformation(predictors)
         target=target.detach()
         logger.info(f'Here is the shape of the target after linear transformation:{target.shape}')
-
-        #target = predictors[:,0] * 2 + predictors[:,1] * 3 + 1
+        target = predictors[:,0] * 2 + predictors[:,1] * 3 + 1
         noise = torch.randn_like(target) * 0.1
-
         target = torch.bernoulli(torch.sigmoid(target + noise))
 
-        return predictors, target
+        return predictors, target.unsqueeze(1)
 
 
 class LogisticRegressionModel(nn.Module):
@@ -52,30 +52,49 @@ class LogisticRegressionModel(nn.Module):
 
 
 if __name__ == "__main__":
+
+    DATA_SIZE=1000
+    EPOCH = 2
+    loss_progression=[]
+    epoch_index=[]
+    good_catch=0
+
+
     logistic_regression_model = LogisticRegressionModel()
     optimizer = optim.SGD(logistic_regression_model.parameters(), lr=0.01)
     loss_fn = nn.BCEWithLogitsLoss()
-    predictors, target = ToyDatasetGenerator.generate(1000)
+    predictors, target = ToyDatasetGenerator.generate(DATA_SIZE)
     assert predictors.shape[0] == target.shape[0]
-    print(f'Predictor first dim {predictors[0]}')
-    #assert predictors[0]==target[0]
-    logits = logistic_regression_model(predictors)
-    logger.info(f"Logits shape : {logits.shape} | Predictors shape : {predictors.shape}")
 
-    EPOCH = 1000
-    loss_progression=[]
-    epoch_index=[]
+
 
     for i in range(EPOCH):
+        logistic_regression_model.train()
         optimizer.zero_grad()
         logits = logistic_regression_model(predictors)
         loss = loss_fn(logits, target)
-        loss.backward(retain_graph=True)
-        optimizer.step()
-        logits = logistic_regression_model(predictors)
-        if i % 10 == 0:
+        print(f'Logit : {logits} | Target : {target}')
+        
+        if i % 50 == 0:
             loss_progression.append(loss.item())
             epoch_index.append(i)
 
+        loss.backward(retain_graph=True)
+        optimizer.step()
+        logits = logistic_regression_model(predictors)
+       
+    
+    logistic_regression_model.eval()
+    eval_logits = logistic_regression_model(predictors)
+    
+    for logit_index,logit in enumerate(eval_logits):
+        print(f' logit rounded : {torch.round(torch.sigmoid(logit)).item()} |  target value : {target[logit_index].item()} ')
+        if torch.round(torch.sigmoid(logit))==target[logit_index].item():
+            good_catch += 1
+
+
+
+    logger.info(f"Accuracy: {(good_catch/DATA_SIZE)*100}%")
+    logger.info(f"Good catch {good_catch} / {DATA_SIZE}")
     logger.info(f"Loss: {loss.item():4f}")
-    plt.scatter(loss_progression,epoch_index)
+    plt.plot(epoch_index, loss_progression)

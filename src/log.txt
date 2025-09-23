@@ -13068,3 +13068,161 @@ Criterion mean is : 0.01794872246682644
 Here is the shape of the target after linear transformation:torch.Size([1000, 1])
 Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
 Loss: 0.657689
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Loss: 0.657689
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Loss: 0.366318
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Loss: 0.366318
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Logits shape : torch.Size([1000, 1]) | Predictors shape : torch.Size([1000, 2])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.000000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.441000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.441000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.441000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.441000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.441000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.441000
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.441000
+Good catch 441 / 1000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 0.441
+Good catch 441 / 1000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 44.1
+Good catch 441 / 1000
+Loss: 0.717793
