@@ -7,7 +7,6 @@ import logging
 import pydantic
 import matplotlib.pyplot as plt
 from pydantic import BaseModel,conint
-import logfire
 import time
 
 torch.manual_seed(0)
@@ -54,33 +53,30 @@ class LogisticRegressionModel(nn.Module):
 if __name__ == "__main__":
 
     DATA_SIZE=1000
-    EPOCH = 2
+    EPOCH = 3000
     loss_progression=[]
     epoch_index=[]
     good_catch=0
 
 
     logistic_regression_model = LogisticRegressionModel()
-    optimizer = optim.SGD(logistic_regression_model.parameters(), lr=0.01)
+    adam_optimizer = optim.AdamW(logistic_regression_model.parameters(), lr=0.01)
     loss_fn = nn.BCEWithLogitsLoss()
     predictors, target = ToyDatasetGenerator.generate(DATA_SIZE)
     assert predictors.shape[0] == target.shape[0]
 
-
-
     for i in range(EPOCH):
         logistic_regression_model.train()
-        optimizer.zero_grad()
+        adam_optimizer.zero_grad()
         logits = logistic_regression_model(predictors)
         loss = loss_fn(logits, target)
-        print(f'Logit : {logits} | Target : {target}')
         
-        if i % 50 == 0:
+        if i % 10 == 0:
             loss_progression.append(loss.item())
             epoch_index.append(i)
 
-        loss.backward(retain_graph=True)
-        optimizer.step()
+        loss.backward()
+        adam_optimizer.step()
         logits = logistic_regression_model(predictors)
        
     
@@ -88,7 +84,6 @@ if __name__ == "__main__":
     eval_logits = logistic_regression_model(predictors)
     
     for logit_index,logit in enumerate(eval_logits):
-        print(f' logit rounded : {torch.round(torch.sigmoid(logit)).item()} |  target value : {target[logit_index].item()} ')
         if torch.round(torch.sigmoid(logit))==target[logit_index].item():
             good_catch += 1
 

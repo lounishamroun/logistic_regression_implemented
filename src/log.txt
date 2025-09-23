@@ -13226,3 +13226,48 @@ Here is the shape of the target after linear transformation:torch.Size([1000, 1]
 Accuracy: 44.1
 Good catch 441 / 1000
 Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 44.1%
+Good catch 441 / 1000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 44.1%
+Good catch 441 / 1000
+Loss: 0.717793
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 45.800000000000004%
+Good catch 458 / 1000
+Loss: 0.712748
+Criterion mean is : -0.0020515406504273415
+Here is the shape of the target after linear transformation:torch.Size([10000, 1])
+Accuracy: 48.209999999999994%
+Good catch 4821 / 10000
+Loss: 0.691814
+Criterion mean is : -0.0033964584581553936
+Here is the shape of the target after linear transformation:torch.Size([50000, 1])
+Accuracy: 48.211999999999996%
+Good catch 24106 / 50000
+Loss: 0.692056
+Criterion mean is : -0.0028831474483013153
+Here is the shape of the target after linear transformation:torch.Size([30000, 1])
+Accuracy: 48.233333333333334%
+Good catch 14470 / 30000
+Loss: 0.691929
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 86.1%
+Good catch 861 / 1000
+Loss: 0.306988
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 86.1%
+Good catch 861 / 1000
+Loss: 0.306889
+Criterion mean is : 0.01794872246682644
+Here is the shape of the target after linear transformation:torch.Size([1000, 1])
+Accuracy: 86.1%
+Good catch 861 / 1000
+Loss: 0.306880
