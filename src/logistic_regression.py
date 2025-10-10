@@ -9,6 +9,7 @@ import matplotlib.pyplot as plt
 from pydantic import BaseModel,conint
 import time
 
+
 torch.manual_seed(0)
 logger = logging.getLogger(__name__)
 logging.basicConfig(level=logging.INFO)
@@ -63,13 +64,17 @@ if __name__ == "__main__":
     adam_optimizer = optim.AdamW(logistic_regression_model.parameters(), lr=0.01)
     loss_fn = nn.BCEWithLogitsLoss()
     predictors, target = ToyDatasetGenerator.generate(DATA_SIZE)
+    predictors_train,target_train = predictors[0:int(DATA_SIZE*0.8)],target[int(DATA_SIZE*0.8):0]
+    print(f'Training predictors shape : {predictors_train.shape} | Training target shape :  {target_train.shape}')
+    predictors_test,target_test = predictors[int(DATA_SIZE*0.2):DATA_SIZE],target[int(DATA_SIZE*0.2):DATA_SIZE]
+    print(f'Testing predictors shape : {predictors_test.shape} | Testing target shape :  {target_test.shape}')
     assert predictors.shape[0] == target.shape[0]
 
     for i in range(EPOCH):
         logistic_regression_model.train()
         adam_optimizer.zero_grad()
-        logits = logistic_regression_model(predictors)
-        loss = loss_fn(logits, target)
+        logits_train = logistic_regression_model(predictors_train)
+        loss = loss_fn(logits_train, target_train)
         
         if i % 10 == 0:
             loss_progression.append(loss.item())
@@ -77,19 +82,18 @@ if __name__ == "__main__":
 
         loss.backward()
         adam_optimizer.step()
-        logits = logistic_regression_model(predictors)
        
-    
     logistic_regression_model.eval()
-    eval_logits = logistic_regression_model(predictors)
+    torch.no_grad()
+    logits_test = logistic_regression_model(predictors_test)
     
-    for logit_index,logit in enumerate(eval_logits):
-        if torch.round(torch.sigmoid(logit))==target[logit_index].item():
+    for logit_index,logit in enumerate(logits_test):
+        if torch.round(torch.sigmoid(logit))==target_test[logit_index].item():
             good_catch += 1
 
 
 
-    logger.info(f"Accuracy: {(good_catch/DATA_SIZE)*100}%")
-    logger.info(f"Good catch {good_catch} / {DATA_SIZE}")
+    logger.info(f"Accuracy: {(good_catch/len(target_test))*100}%")
+    logger.info(f"Good catch {good_catch/len(target_test)}")
     logger.info(f"Loss: {loss.item():4f}")
     plt.plot(epoch_index, loss_progression)
